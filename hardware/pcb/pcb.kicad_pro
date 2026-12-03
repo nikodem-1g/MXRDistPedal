@@ -576,9 +576,9 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "gerber/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "pcb.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
