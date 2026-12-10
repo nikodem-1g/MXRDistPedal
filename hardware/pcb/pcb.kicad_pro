@@ -543,7 +543,7 @@
         "line_style": 0,
         "name": "GND",
         "pcb_color": "rgb(65, 65, 65)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgb(65, 65, 65)",
         "tuning_profile": ""
       },
@@ -551,8 +551,15 @@
         "line_style": 0,
         "name": "PWR",
         "pcb_color": "rgb(255, 53, 60)",
-        "priority": 1,
+        "priority": 2,
         "schematic_color": "rgb(255, 53, 60)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "SIG",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgb(73, 219, 255)",
         "tuning_profile": ""
       }
     ],
@@ -569,6 +576,14 @@
       {
         "netclass": "GND",
         "pattern": "GND"
+      },
+      {
+        "netclass": "SIG",
+        "pattern": "/SIG*"
+      },
+      {
+        "netclass": "SIG",
+        "pattern": "/IN"
       }
     ]
   },
@@ -713,7 +728,7 @@
         "uuid": "7bbde147-45df-43a2-8468-dc5b19d52345"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR1-10,C1-6,D1-2,H1,J1-5,MH2-4,R1-7,U1",
+    "used_designators": "#FLG1-2,#PWR1-10,C1-6,D1-2,H1,J1-6,MH2-4,R1-7,U1",
     "variants": []
   },
   "sheets": [
