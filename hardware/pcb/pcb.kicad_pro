@@ -593,7 +593,7 @@
       "netlist": "",
       "plot": "gerber/",
       "specctra_dsn": "",
-      "step": "pcb.step",
+      "step": "../case/pcb.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
